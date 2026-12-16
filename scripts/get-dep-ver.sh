@@ -21,8 +21,8 @@ NGX_GEOIP2_VERSION=$(curl -s --connect-timeout 10 --retry 2 --retry-delay 5 "htt
 
 
 if [ -z "$LIBXML2_VERSION" ]; then
-  echo "❌ Failed to fetch libxml2 latest version, fallback to 2.15.3"
-  LIBXML2_VERSION=2.15.3
+  echo "❌ Failed to fetch libxml2 latest version, fallback to 2.15.4"
+  LIBXML2_VERSION=2.15.4
 else
   echo "✅ LIBXML2_VERSION=$LIBXML2_VERSION"
 fi
@@ -42,29 +42,29 @@ else
 fi
 
 if [ -z "$OPENSSL_VERSION" ]; then
-  echo "❌ Failed to fetch OpenSSL latest version, fallback to 4.0.1"
-  OPENSSL_VERSION=4.0.1
+  echo "❌ Failed to fetch OpenSSL latest version, fallback to 4.1.1"
+  OPENSSL_VERSION=4.1.1
 else
   echo "✅ OPENSSL_VERSION=$OPENSSL_VERSION"
 fi
 
 if [ -z "$ZLIB_VERSION" ]; then
-  echo "❌ Failed to fetch zlib latest version, fallback to 1.3.2"
-  ZLIB_VERSION=1.3.2
+  echo "❌ Failed to fetch zlib latest version, fallback to 1.4"
+  ZLIB_VERSION=1.4
 else
   echo "✅ ZLIB_VERSION=$ZLIB_VERSION"
 fi
 
 if [ -z "$PCRE2_VERSION" ]; then
-  echo "❌ Failed to fetch PCRE2 latest version, fallback to 10.47"
-  PCRE2_VERSION=10.47
+  echo "❌ Failed to fetch PCRE2 latest version, fallback to 10.49"
+  PCRE2_VERSION=10.49
 else
   echo "✅ PCRE2_VERSION=$PCRE2_VERSION"
 fi
 
 if [ -z "$LIBMAXMINDDB_VERSION" ]; then
-  echo "❌ Failed to fetch libmaxminddb latest version, fallback to 1.13.3"
-  LIBMAXMINDDB_VERSION=1.13.3
+  echo "❌ Failed to fetch libmaxminddb latest version, fallback to 1.14.1"
+  LIBMAXMINDDB_VERSION=1.14.1
 else
   echo "✅ LIBMAXMINDDB_VERSION=$LIBMAXMINDDB_VERSION"
 fi
